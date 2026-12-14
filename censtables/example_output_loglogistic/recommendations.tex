@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Practical recommendations distilled from the validation tables.}
+\label{tab:recommendations}
+\small
+\begin{tabular}{p{4.6cm}p{7.4cm}l}
+\toprule
+Question & Answer & Source \\
+\midrule
+Which scheme gives most power at small $n$ (Log-logistic)? & Type-I ($+4$ pp) vs.\ Type-II at $n=50$, $\beta<1$; Random worse ($-7$ pp) & Tab.~\ref{tab:power_loglogistic} \\
+When is the noncentral-$\chi^2$ formula reliable (Log-logistic)? & $E[D]\ge25$ (within $5\%$); $E[D]\ge100$ (within $3\%$) & Tab.~\ref{tab:convergence_loglogistic} \\
+Does Random match Type-I/II for Log-logistic? & No --- $\mathcal{I}_{11}$ differs by $\sim19\%$ at $\beta=0.5$ & Tab.~\ref{tab:opinfo_loglogistic} \\
+When does Hybrid deviate from the $n\to\infty$ theory? & emp/th($n\to\infty$) $\mathcal{I}_{11}\approx0.98$--$1.00$ at $\beta<1$: the stopping time $\tau_n$ is random; the exact finite-$n$ information gives emp/exact $1.000$--$1.001$ & Tab.~\ref{tab:opinfo_loglogistic} \\
+Is the $95\%$ Wald interval calibrated? & Yes at $n=100$ & Tab.~\ref{tab:biassd_type2} \\
+How many subjects for $80\%$ power (Log-logistic)? & $n^*$ from the exact finite-$n$ information $\mathcal{I}^{(n)}$; finite-sample $n\approx0.88\,n^*$; $E[D]^*$ depends on $\beta$ for this model & Tab.~\ref{tab:samplesize_loglogistic} \\
+Wald, LR or score (Log-logistic)? & size closest to $\alpha$: score (mean $|$size$-\alpha|$: Wald $0.004$, LR $0.003$, score $0.003$); power closest to the $\mathcal{I}(\theta_1)$ plug-in value: Wald (Wald $0.025$, LR $0.069$, score $0.067$); common limit & Tab.~\ref{tab:tests_loglogistic} \\
+What if the sample falls short (Log-logistic)? & plan $n^*=118$ gives power $0.859$; half the plan gives $0.529$ (margin above $\alpha$: $59\%$ of the planned one) & Tab.~\ref{tab:degradation_loglogistic} \\
+Do all schemes coincide at $\beta=1$? & Yes --- no censoring (consistency check) & Tab.~\ref{tab:power_loglogistic} \\
+\bottomrule
+\end{tabular}
+\end{table}

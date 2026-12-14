@@ -1,0 +1,38 @@
+\begin{table}[htbp]
+\centering
+\caption{Power of the Wald test, weibull model, shapes gamma=(1.5,0.7). $H_0: a_{1}=1.0$ vs.\ $H_1: a_{1}=1.35$ ($\Delta=0.35$, 35\% relative), $\alpha=0.05$, $R=4000$.}
+\label{tab:power_weibull}
+\small
+\begin{tabular}{rllrrrrrrrr}
+\toprule
+$n$ & $\beta$ & Scheme & $E[D]$ & Size (MCSE) & Power Emp. (MCSE) & Power Theor. & $\Delta$ & $\hat\beta_{H_1}$ & $P(T_0)$ $H_0/H_1$ & $\mathcal{I}_{11}$ emp. \\
+\midrule
+50 & 0.50 & Type-I & 25.0 & 0.060 (0.004) & \textbf{0.122 (0.005)} & 0.182 & \textbf{-0.060} & 0.56 & -- & 0.2563 \\
+50 & 0.50 & Type-II & 25.0 & 0.049 (0.003) & \textbf{0.092 (0.005)} & 0.162 & \textbf{-0.070} & 0.50 & -- & 0.2575 \\
+50 & 0.50 & Hybrid & 23.6 & 0.060 (0.004) & \textbf{0.095 (0.005)} & 0.162 & \textbf{-0.067} & 0.49 & 0.45 / 0.16 & 0.2368 \\
+50 & 0.50 & Random & 25.1 & 0.065 (0.004) & \textbf{0.113 (0.005)} & 0.183 & \textbf{-0.070} & 0.54 & -- & 0.2779 \\
+50 & 1.00 & Type-I & 50.0 & 0.048 (0.003) & \textbf{0.290 (0.007)} & 0.332 & \textbf{-0.042} & 1.00 & -- & 0.6580 \\
+50 & 1.00 & Type-II & 50.0 & 0.048 (0.003) & \textbf{0.290 (0.007)} & 0.332 & \textbf{-0.042} & 1.00 & -- & 0.6580 \\
+50 & 1.00 & Hybrid & 50.0 & 0.048 (0.003) & \textbf{0.290 (0.007)} & 0.332 & \textbf{-0.042} & 1.00 & 0.00 / 0.00 & 0.6580 \\
+50 & 1.00 & Random & 50.0 & 0.048 (0.003) & \textbf{0.290 (0.007)} & 0.332 & \textbf{-0.042} & 1.00 & -- & 0.6580 \\
+100 & 0.50 & Type-I & 50.0 & 0.063 (0.004) & \textbf{0.274 (0.007)} & 0.315 & \textbf{-0.042} & 0.56 & -- & 0.2557 \\
+100 & 0.50 & Type-II & 50.0 & 0.054 (0.004) & \textbf{0.227 (0.007)} & 0.277 & \textbf{-0.050} & 0.50 & -- & 0.2564 \\
+100 & 0.50 & Hybrid & 48.0 & 0.065 (0.004) & \textbf{0.227 (0.007)} & 0.277 & \textbf{-0.050} & 0.50 & 0.46 / 0.10 & 0.2418 \\
+100 & 0.50 & Random & 50.0 & 0.047 (0.003) & \textbf{0.258 (0.007)} & 0.318 & \textbf{-0.060} & 0.54 & -- & 0.2777 \\
+100 & 1.00 & Type-I & 100.0 & 0.048 (0.003) & \textbf{0.602 (0.008)} & 0.578 & \textbf{+0.024} & 1.00 & -- & 0.6575 \\
+100 & 1.00 & Type-II & 100.0 & 0.048 (0.003) & \textbf{0.602 (0.008)} & 0.578 & \textbf{+0.024} & 1.00 & -- & 0.6575 \\
+100 & 1.00 & Hybrid & 100.0 & 0.048 (0.003) & \textbf{0.602 (0.008)} & 0.578 & \textbf{+0.024} & 1.00 & 0.00 / 0.00 & 0.6575 \\
+100 & 1.00 & Random & 100.0 & 0.048 (0.003) & \textbf{0.602 (0.008)} & 0.578 & \textbf{+0.024} & 1.00 & -- & 0.6575 \\
+200 & 0.50 & Type-I & 99.9 & 0.054 (0.004) & 0.550 (0.008) & 0.552 & -0.002 & 0.56 & -- & 0.2550 \\
+200 & 0.50 & Type-II & 100.0 & 0.050 (0.003) & 0.505 (0.008) & 0.489 & +0.016 & 0.50 & -- & 0.2554 \\
+200 & 0.50 & Hybrid & 97.1 & 0.054 (0.004) & 0.505 (0.008) & 0.489 & +0.015 & 0.50 & 0.48 / 0.04 & 0.2450 \\
+200 & 0.50 & Random & 100.0 & 0.051 (0.003) & \textbf{0.574 (0.008)} & 0.557 & \textbf{+0.017} & 0.54 & -- & 0.2782 \\
+200 & 1.00 & Type-I & 200.0 & 0.047 (0.003) & \textbf{0.922 (0.004)} & 0.862 & \textbf{+0.060} & 1.00 & -- & 0.6567 \\
+200 & 1.00 & Type-II & 200.0 & 0.047 (0.003) & \textbf{0.922 (0.004)} & 0.862 & \textbf{+0.060} & 1.00 & -- & 0.6567 \\
+200 & 1.00 & Hybrid & 200.0 & 0.047 (0.003) & \textbf{0.922 (0.004)} & 0.862 & \textbf{+0.060} & 1.00 & 0.00 / 0.00 & 0.6567 \\
+200 & 1.00 & Random & 200.0 & 0.047 (0.003) & \textbf{0.922 (0.004)} & 0.862 & \textbf{+0.060} & 1.00 & -- & 0.6567 \\
+\bottomrule
+\end{tabular}
+\\[4pt]
+{\small $E[D]=$ mean observed events. Size $=$ empirical rejection rate under $H_0$ (target $\alpha$). Power Theor.\ $=1-F_{\chi^2_1(\lambda^*)}(\chi^2_{1,1-\alpha})$, $\lambda^*=n\Delta^2\mathcal{I}_{11}$ at the alternative $\theta_1$ (plug-in approximation for a fixed alternative, not a limit theorem); the design is fixed at the null: $T_0=F_0^{-1}(\beta)$ for Type-I, $r=\lceil\beta n\rceil$ for Type-II, both for hybrid, so under $H_1$ Type-I observes a fraction $F_1(T_0)\ne\beta$ while Type-II stops at $F_1^{-1}(\beta)$ and $\mathcal{I}(\theta_1)$ differs between the schemes (a property of the schemes, not of the convention). Power Theor.\ uses $\mathcal{I}$ ($n\to\infty$); the exact finite-$n$ information $\mathcal{I}^{(n)}$ (Table~\ref{tab:opinfo_weibull}) of the Type-II / hybrid cells differs from it by $-1.7\%$ to $+0.3\%$ here ($\mathcal{I}^{(n)}/\mathcal{I}-1$; negative: the asymptotic $\mathcal{I}$ overstates power). Size and power are \emph{unconditional} (share of all $R$ replications; a replication without an event of the tested cause counts as not rejected; here every replication had one, so they equal the conditional values). MCSE $=\sqrt{p(1-p)/R}$ ($\approx0.008$ at $p=0.5$, $0.003$ at $p=0.95$, $R=4000$). $\Delta=$ Emp.$-$Theor.; \textbf{bold} marks $|\Delta|>2\,$MCSE. Two finite-sample effects move Emp.\ away from the first-order value in opposite directions: at few events ($E[D]\lesssim30$) the right-skew of the Wald statistic gives a power \emph{deficit}; at many events a $35\%$ effect is non-local and the first-order $\lambda^*$ \emph{under}-states the true power (e.g.\ $\beta=1$, $n=200$: Emp.\ exceeds Theor.\ by $\sim14$ MCSE; the gap is statistic-dependent and not a design flaw). The null design is fixed, so at matched $\beta$ the schemes share the null $\tau^*$; under the alternative the fixed-time schemes (Type-I, Random) let the event count of cause 1 respond to the alternative, the fixed-count schemes (Type-II, Hybrid) do not ($E[D_{1}]\approx16.2$ for Type-I vs.\ $14.0$ for Type-II at $n=50$, $\beta=0.5$), giving higher small-$n$ power. At $\beta=1$ there is no censoring and all schemes coincide. $\hat\beta_{H_1}=$ achieved fraction of observed events under $H_1$; $P(T_0)=$ share of replications in which the hybrid horizon $T_0$ stopped the test before the $r$-th failure, under $H_0$ / $H_1$ (over all replications). $\mathcal{I}_{11}$ emp.\ $=$ mean observed information at $a_{10}$ per unit under $H_0$.}
+\end{table}

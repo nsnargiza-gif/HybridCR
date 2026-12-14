@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\caption{Per-unit operational information $\mathcal{I}_{11}$: theory vs.\ Monte-Carlo, weibull model, gamma=(1.5,0.7) ($n=200$, $R=4000$).}
+\label{tab:opinfo_weibull}
+\small
+\begin{tabular}{lrrrrrrrrrrrrp{3.2cm}}
+\toprule
+ & \multicolumn{4}{c}{$\beta=0.50$} & \multicolumn{4}{c}{$\beta=0.75$} & \multicolumn{4}{c}{$\beta=1.00$} &  \\
+Scheme & $\mathcal{I}_{11}$ ($n\to\infty$) & $\mathcal{I}_{11}^{(n)}$ exact & emp. & emp/exact & $\mathcal{I}_{11}$ ($n\to\infty$) & $\mathcal{I}_{11}^{(n)}$ exact & emp. & emp/exact & $\mathcal{I}_{11}$ ($n\to\infty$) & $\mathcal{I}_{11}^{(n)}$ exact & emp. & emp/exact & Interpretation (all $\beta$) \\
+\midrule
+Type-I & 0.2553 & 0.2553 & 0.2555 & 1.001 & 0.4460 & 0.4460 & 0.4460 & 1.000 & 0.6570 & 0.6570 & 0.6570 & 1.000 & theory accurate at every $\beta$ \\
+Type-II & 0.2553 & 0.2556 & 0.2556 & 1.000 & 0.4460 & 0.4461 & 0.4459 & 0.999 & 0.6570 & 0.6570 & 0.6570 & 1.000 & theory accurate at every $\beta$ \\
+Hybrid & 0.2553 & 0.2453 & 0.2454 & 1.000 & 0.4460 & 0.4363 & 0.4362 & 1.000 & 0.6570 & 0.6570 & 0.6570 & 1.000 & $-4\%$ ($\beta=0.5$), $-2\%$ ($\beta=0.75$) vs.\ $n\to\infty$: random stopping time $\tau_n$; the exact finite-$n$ information explains it \\
+Random & 0.2778 & 0.2778 & 0.2782 & 1.001 & 0.4633 & 0.4633 & 0.4634 & 1.000 & 0.6570 & 0.6570 & 0.6570 & 1.000 & $+9\%$ ($\beta=0.5$), $+4\%$ ($\beta=0.75$) vs.\ Type-I: not memoryless \\
+\bottomrule
+\end{tabular}
+\\[4pt]
+{\small Theory ($n\to\infty$): $\mathcal{I}_{jj}=\int_0^{\tau^*}(\partial_a\log\lambda_j)^2\lambda_j S\,[G]\,du$ --- the expected Fisher information per unit of the censored competing-risks experiment (exponential closed form $\beta/(a_j\lambda_0)$; any proportional family $p_j/a_j^2$ with $p_j=\int_0^{\tau^*}\lambda_j S\,du$). Exact ($n$): for Type-II and hybrid the stopping time $\tau_n=\min(X_{(r)},T_0)$ is random; a unit is at risk at $u\le\tau_n$ iff $X_i\ge u$, $u\le T_0$ and at most $r-1$ of the other $n-1$ units failed before $u$, hence $\mathcal{I}^{(n)}_{jj}=\int_0^{T_0}(\partial_a\log\lambda_j)^2\lambda_j S\,P\{\mathrm{Bin}(n-1,F(u))\le r-1\}\,du$ ($T_0=\infty$ for Type-II); for Type-I and random censoring $\mathcal{I}^{(n)}=\mathcal{I}$. Empirical: mean observed information at $a_{j0}$ divided by $n$ ($=\overline{D_j}/(n a_j^2)$ for proportional families), conditional on $D_j\ge1$ (here all replications; $^\dagger$: share below $0.9$, the selection on $D_j\ge1$ biases the empirical value). Random censoring: $C\sim\mathrm{Exp}(\rho)$ with $\rho$ set so $P(X\le C)=\beta$. \textbf{Bold}: $|$emp/exact$-1|>2\%$; largest over the table $0.1\%$. At matched $\beta$ and at $\theta_0$, Type-I/II/hybrid share $\tau^*$; random coincides with them only for the memoryless (exponential) model.}
+\end{table}

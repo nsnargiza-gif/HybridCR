@@ -1,0 +1,42 @@
+# python tests/independent_validation.py  (censtables 2.9.2, 2026-12-14T05:57Z, Python 3.13.18, scipy 1.18.1, mpmath 1.4.1, node v22.23.5; also re-run with Python 3.10.22, numpy 1.24.4, scipy 1.10.1: identical results)
+[OK] A scipy re-derivation: 384 cells, max rel dI 2.4e-11, max rel dlambda 2.4e-11, max |dpower| 1.0e-11, n* equal 384/384
+[OK] B mpmath (25 digits): 160 distinct information values, max rel diff 8.2e-12
+[OK] C Weibull equal shapes, closed form beta/(a_j a_sum): 160 cells, max rel diff 2.1e-10
+[OK] D Python hazard-only path vs closed forms: 144 cells (Weibull, Gompertz, log-logistic), max rel dI 1.7e-12, max |dpower| 7.5e-13
+[OK] E browser hazard-only path vs closed forms: 144 cells, max rel dI 1.7e-12, max |dpower| 7.5e-13
+[OK] F exact finite-n information (Type-II, hybrid) vs MC, R=4000: 24 cells, max |emp/I_n - 1| 0.0025
+    exp type2 b=0.5 n=50: emp/I_inf=0.999 emp/I_n=0.999
+    exp type2 b=0.5 n=200: emp/I_inf=1.000 emp/I_n=1.000
+    exp type2 b=0.75 n=50: emp/I_inf=1.013 emp/I_n=1.000
+    exp type2 b=0.75 n=200: emp/I_inf=1.000 emp/I_n=1.000
+    exp hybrid b=0.5 n=50: emp/I_inf=0.943 emp/I_n=1.000
+    exp hybrid b=0.5 n=200: emp/I_inf=0.972 emp/I_n=1.000
+    exp hybrid b=0.75 n=50: emp/I_inf=0.974 emp/I_n=1.000
+    exp hybrid b=0.75 n=200: emp/I_inf=0.984 emp/I_n=1.000
+    wei type2 b=0.5 n=50: emp/I_inf=1.002 emp/I_n=0.998
+    wei type2 b=0.5 n=200: emp/I_inf=1.001 emp/I_n=1.000
+    wei type2 b=0.75 n=50: emp/I_inf=1.019 emp/I_n=1.000
+    wei type2 b=0.75 n=200: emp/I_inf=1.000 emp/I_n=0.999
+    wei hybrid b=0.5 n=50: emp/I_inf=0.921 emp/I_n=0.998
+    wei hybrid b=0.5 n=200: emp/I_inf=0.962 emp/I_n=1.001
+    wei hybrid b=0.75 n=50: emp/I_inf=0.965 emp/I_n=0.999
+    wei hybrid b=0.75 n=200: emp/I_inf=0.978 emp/I_n=1.000
+    log type2 b=0.3 n=50: emp/I_inf=0.988 emp/I_n=1.002
+    log type2 b=0.3 n=200: emp/I_inf=0.998 emp/I_n=1.002
+    log type2 b=0.5 n=50: emp/I_inf=0.991 emp/I_n=0.998
+    log type2 b=0.5 n=200: emp/I_inf=1.000 emp/I_n=1.001
+    log hybrid b=0.3 n=50: emp/I_inf=0.942 emp/I_n=1.000
+    log hybrid b=0.3 n=200: emp/I_inf=0.975 emp/I_n=1.002
+    log hybrid b=0.5 n=50: emp/I_inf=0.973 emp/I_n=0.998
+    log hybrid b=0.5 n=200: emp/I_inf=0.989 emp/I_n=1.001
+[OK] G exact I_n vs independent mpmath (dense grid): 54 cells, max rel Python 2.5e-11, browser 2.6e-11; closed form (r/n)/(a_j a_sum) 9 cells 2.2e-16
+[OK] H numerical cumulative hazard vs closed forms: t in [1e-3, 1e9], log-logistic k 0.7..3 and Weibull: max rel Python 2.9e-12, browser 2.9e-12
+[OK] I exact I_n vs analytics; primary n* (I_n) in the reference: exp. Type-II beta (0.1, 0.2, 0.5, 0.9, 0.99, 1.0) x n (50, 200, 2000) x 2 causes x 2 rate sets (72 cells): max rel Python 1.0e-13, browser 1.1e-12; beta=1 Type-II/hybrid = asymptotic I: 1.0e-13; hybrid <= min(Type-II, Type-I) violations 0; reference: 24 n*_exact cells, mismatches 0, I_n max rel 1.0e-13
+[OK] J stable n* (non-monotone n I_n) and exact r: 120 cells, unstable n* 0; Python = engine 12/12; r(beta=0.07, n=100): engine 7.000000, Python 7.000000 (must be 7)
+[OK] K heavy tails on every cause vs mpmath: log-logistic 0.5/0.5 and 0.3/0.4, 8 cells: I_n max rel Python 2.1e-12, browser 3.0e-12; asymptotic I (beta=1) Python 2.1e-12, browser 2.6e-12
+ALL OK
+
+# python tests/compare_js_python.py
+theory: 96 cells, max |diff| = 3.80e-13
+monte-carlo: 24 cells, max |z| = 1.93 (noise if < ~3)
+OK

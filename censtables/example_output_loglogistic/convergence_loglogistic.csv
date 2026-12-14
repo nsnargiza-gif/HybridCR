@@ -1,0 +1,8 @@
+"Convergence of the noncentral-$\chi^2$ power approximation with $n$ (loglogistic, Type-I, $\beta=0.5$, $\Delta=0.35$, $R=4000$). Shows from which sample size the asymptotic formula is reliable."
+$n$,$E[D]$,Emp. power (MCSE),Theor. power,$\Delta$,Rel. err.,$\hat\beta_{H_1}$,$P(T_0)$ $H_0/H_1$
+50,25,0.481 (0.008),0.486,-0.005,-1\%,0.62,--
+100,50,0.806 (0.006),0.777,+0.029,+4\%,0.62,--
+200,100,0.988 (0.002),0.970,+0.017,+2\%,0.62,--
+500,250,1.000 (0.000),1.000,+0.000,+0\%,0.62,--
+
+"\textbf{Bold} $\Delta$: empirical and theoretical power differ by $>2\,$MCSE. Theor.\ is the plug-in $\lambda^*=n\Delta^2\mathcal{I}_{11}(\theta_1)$ for a fixed alternative (an approximation, not a limit: with fixed $\Delta$ both powers tend to 1); the gap is not a null-vs-alternative information artefact and reflects the finite-sample distribution of the Wald statistic, which is right-skewed at small $E[D]$ (empirical power below the noncentral-$\chi^2$ limit) and approaches it from above at moderate $n$; the residual at the largest $n$ is a second-order $O(n^{-1})$ term. Reliability thresholds are in \emph{events}, not $n$: within $5\%$ for $E[D]\gtrsim25$ ($n\ge50$ at $\beta=0.5$), within $3\%$ for $E[D]\gtrsim100$ ($n\ge200$ at $\beta=0.5$); the $n$-threshold scales as $E[D]/\beta$."

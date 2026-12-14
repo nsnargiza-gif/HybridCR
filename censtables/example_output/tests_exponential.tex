@@ -1,0 +1,39 @@
+\begin{table}[htbp]
+\centering
+\caption{Wald, likelihood-ratio and score tests on the same replications, exponential model. $H_0: a_{1}=1.0$ vs.\ $H_1: a_{1}=1.35$, $\alpha=0.05$, $R=4000$.}
+\label{tab:tests_exponential}
+\small
+\begin{tabular}{rllrrrrrrrrr}
+\toprule
+ &  &  &  & \multicolumn{3}{c}{Size (MCSE $\approx$0.003)} & \multicolumn{3}{c}{Power Emp.} & \multicolumn{2}{c}{Power Theor.} \\
+$n$ & $\beta$ & Scheme & $E[D]$ & Wald & LR & Score & Wald & LR & Score & $\mathcal{I}(\theta_1)$ & $\mathcal{I}(\theta_0)$ \\
+\midrule
+50 & 0.50 & Type-I & 25.0 & \textbf{0.059} & 0.053 & 0.052 & \textbf{0.165} & \textbf{0.256} & \textbf{0.269} & 0.221 & 0.298 \\
+50 & 0.50 & Type-II & 25.0 & 0.045 & 0.048 & 0.047 & \textbf{0.128} & \textbf{0.239} & \textbf{0.180} & 0.198 & 0.298 \\
+50 & 0.50 & Hybrid & 23.6 & 0.056 & 0.055 & \textbf{0.043} & \textbf{0.128} & \textbf{0.239} & \textbf{0.180} & 0.198 & 0.298 \\
+50 & 0.50 & Random & 25.1 & \textbf{0.058} & 0.055 & 0.054 & \textbf{0.144} & \textbf{0.246} & \textbf{0.238} & 0.214 & 0.298 \\
+50 & 1.00 & Type-I & 50.0 & 0.046 & 0.047 & 0.044 & \textbf{0.310} & \textbf{0.406} & 0.361 & 0.347 & 0.524 \\
+50 & 1.00 & Type-II & 50.0 & 0.046 & 0.047 & 0.044 & \textbf{0.310} & \textbf{0.406} & 0.361 & 0.347 & 0.524 \\
+50 & 1.00 & Hybrid & 50.0 & 0.046 & 0.047 & 0.044 & \textbf{0.310} & \textbf{0.406} & 0.361 & 0.347 & 0.524 \\
+50 & 1.00 & Random & 50.0 & 0.046 & 0.047 & 0.044 & \textbf{0.310} & \textbf{0.406} & 0.361 & 0.347 & 0.524 \\
+100 & 0.50 & Type-I & 50.0 & \textbf{0.061} & 0.055 & 0.056 & \textbf{0.369} & \textbf{0.450} & \textbf{0.461} & 0.389 & 0.524 \\
+100 & 0.50 & Type-II & 50.0 & 0.055 & 0.054 & 0.054 & \textbf{0.319} & \textbf{0.418} & \textbf{0.365} & 0.347 & 0.524 \\
+100 & 0.50 & Hybrid & 48.0 & \textbf{0.060} & 0.057 & 0.048 & \textbf{0.319} & \textbf{0.418} & \textbf{0.365} & 0.347 & 0.524 \\
+100 & 0.50 & Random & 50.1 & 0.045 & 0.043 & 0.044 & \textbf{0.341} & \textbf{0.435} & \textbf{0.436} & 0.377 & 0.524 \\
+100 & 1.00 & Type-I & 100.0 & 0.051 & 0.054 & 0.052 & \textbf{0.623} & \textbf{0.690} & \textbf{0.653} & 0.601 & 0.815 \\
+100 & 1.00 & Type-II & 100.0 & 0.051 & 0.054 & 0.052 & \textbf{0.623} & \textbf{0.690} & \textbf{0.653} & 0.601 & 0.815 \\
+100 & 1.00 & Hybrid & 100.0 & 0.051 & 0.054 & 0.052 & \textbf{0.623} & \textbf{0.690} & \textbf{0.653} & 0.601 & 0.815 \\
+100 & 1.00 & Random & 100.0 & 0.051 & 0.054 & 0.052 & \textbf{0.623} & \textbf{0.690} & \textbf{0.653} & 0.601 & 0.815 \\
+200 & 0.50 & Type-I & 99.9 & 0.054 & 0.050 & 0.049 & \textbf{0.681} & \textbf{0.740} & \textbf{0.750} & 0.661 & 0.815 \\
+200 & 0.50 & Type-II & 100.0 & 0.052 & 0.052 & 0.051 & \textbf{0.627} & \textbf{0.697} & \textbf{0.660} & 0.601 & 0.815 \\
+200 & 0.50 & Hybrid & 97.1 & 0.055 & 0.053 & 0.044 & \textbf{0.627} & \textbf{0.697} & \textbf{0.660} & 0.601 & 0.815 \\
+200 & 0.50 & Random & 100.1 & 0.047 & 0.047 & 0.044 & \textbf{0.673} & \textbf{0.730} & \textbf{0.726} & 0.643 & 0.815 \\
+200 & 1.00 & Type-I & 200.0 & 0.050 & 0.051 & 0.050 & \textbf{0.933} & \textbf{0.948} & \textbf{0.941} & 0.879 & 0.981 \\
+200 & 1.00 & Type-II & 200.0 & 0.050 & 0.051 & 0.050 & \textbf{0.933} & \textbf{0.948} & \textbf{0.941} & 0.879 & 0.981 \\
+200 & 1.00 & Hybrid & 200.0 & 0.050 & 0.051 & 0.050 & \textbf{0.933} & \textbf{0.948} & \textbf{0.941} & 0.879 & 0.981 \\
+200 & 1.00 & Random & 200.0 & 0.050 & 0.051 & 0.050 & \textbf{0.933} & \textbf{0.948} & \textbf{0.941} & 0.879 & 0.981 \\
+\bottomrule
+\end{tabular}
+\\[4pt]
+{\small Wald $=(\hat a-a_0)^2J(\hat a)$, LR $=2[\ell(\hat a)-\ell(a_0)]$, score $=U(a_0)^2/(n\mathcal{I}_{jj}(\theta_0))$; all three are referred to $\chi^2_{1,1-\alpha}$ and share the noncentral-$\chi^2_1(\lambda^*)$ limit. Theor.: $\lambda^*=n\Delta^2\mathcal{I}_{jj}$ with $\mathcal{I}$ at the alternative $\theta_1$ (plug-in approximation for a fixed alternative) or at the null $\theta_0$ (local-alternative limit). Size and power are unconditional (all $R$ replications), so the MCSE in the header is exact. Power is \emph{not} size-adjusted: a test whose size exceeds $\alpha$ gains power for that reason alone, so read each power column together with its size column. Mean $|$Emp.$-$Theor.$|$ over all cells and tests: $0.051$ ($\mathcal{I}(\theta_1)$) vs.\ $0.120$ ($\mathcal{I}(\theta_0)$). Largest spread between the three tests: $0.112$ at $n=50$, $\beta=0.5$, Type-II. \textbf{Bold}: size departs from $\alpha$, or power from the $\mathcal{I}(\theta_1)$ plug-in value, by $>2$ MCSE.}
+\end{table}

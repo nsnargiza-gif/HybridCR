@@ -1,0 +1,36 @@
+\documentclass[11pt]{article}
+\usepackage{booktabs,amssymb,amsmath,geometry}
+\geometry{margin=0.8in}
+\begin{document}
+\section*{How to use these tables}
+Start with the \emph{recommendations} table for the choice of scheme. Given a target effect $\Delta$ and power, the \emph{required-$n$} table returns $n^*$, the finite-sample $n$, and $E[D]^*$ (plan by events). Check the \emph{convergence} table to see whether the noncentral-$\chi^2$ formula is accurate at your event count (thresholds are in events, not $n$). The \emph{power} tables give full curves for the four schemes; the \emph{operational-information} tables explain the differences behind them. The \emph{coverage} tables give interval calibration under $H_0$ and $H_1$; the \emph{degradation} table shows what an under-funded sample costs. Critical-value tables are for manual calculation. All tables use the same $R$ replications and are internally consistent (size $+$ coverage $=1$ under $H_0$).
+
+\input{power_exponential}
+
+\input{power_weibull}
+
+\input{tests_exponential}
+
+\input{tests_weibull}
+
+\input{opinfo_exponential}
+
+\input{opinfo_weibull}
+
+\input{biassd_type2}
+
+\input{convergence_exponential}
+
+\input{critical_points}
+
+\input{noncentral}
+
+\input{samplesize_exponential}
+
+\input{coverage_h1}
+
+\input{degradation}
+
+\input{recommendations}
+
+\end{document}

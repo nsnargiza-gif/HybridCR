@@ -1,0 +1,159 @@
+{
+ "generator": "censtables",
+ "version": "2.9",
+ "R": 4000,
+ "mc_convention": "unconditional",
+ "facts": [
+  {
+   "type": "power",
+   "facts": {
+    "label": "Log-logistic",
+    "coincide": true,
+    "gains": [
+     [
+      50.0,
+      0.5,
+      0.04249999999999998,
+      -0.07100000000000001
+     ],
+     [
+      100.0,
+      0.5,
+      0.025249999999999995,
+      -0.07874999999999999
+     ],
+     [
+      200.0,
+      0.5,
+      0.004250000000000087,
+      -0.029249999999999998
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tests",
+   "facts": {
+    "label": "Log-logistic",
+    "alpha": 0.05,
+    "sizeDev": [
+     0.003874999999999998,
+     0.003229166666666666,
+     0.0027812500000000003
+    ],
+    "powDev": [
+     0.02484661902106904,
+     0.06869654192268382,
+     0.06675904192268384
+    ]
+   }
+  },
+  {
+   "type": "opinfo",
+   "facts": {
+    "label": "Log-logistic",
+    "random_rel": [
+     [
+      0.5,
+      -0.18813917182681228
+     ]
+    ],
+    "hybrid": [
+     [
+      0.5,
+      0.9831652107423222
+     ],
+     [
+      0.75,
+      0.9951708587104919
+     ]
+    ],
+    "hybrid_n": [
+     [
+      0.5,
+      1.0013130967188437
+     ],
+     [
+      0.75,
+      1.0001846825605145
+     ]
+    ]
+   }
+  },
+  {
+   "type": "biassd",
+   "facts": {
+    "label": "",
+    "n": 100,
+    "flagged": []
+   }
+  },
+  {
+   "type": "convergence",
+   "facts": {
+    "label": "Log-logistic",
+    "beta": 0.5,
+    "thresholds": {
+     "0.05": {
+      "n": 50,
+      "E": 25.0415
+     },
+     "0.03": {
+      "n": 200,
+      "E": 99.9465
+     }
+    }
+   }
+  },
+  {
+   "type": "samplesize",
+   "facts": {
+    "label": "Log-logistic",
+    "ratio": 0.8757784378822295,
+    "invariant": false,
+    "scheme": "type2",
+    "target": 0.8,
+    "edges": [],
+    "nExact": [
+     118,
+     100,
+     97
+    ],
+    "nAsym": [
+     118,
+     100,
+     97
+    ],
+    "family": "loglogistic",
+    "infoAt": "alt",
+    "delta": 0.35,
+    "alpha": 0.05,
+    "j": 0,
+    "betas": [
+     0.5,
+     0.75,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "degradation",
+   "facts": {
+    "label": "Log-logistic",
+    "nPlan": 118,
+    "pPlan": 0.85925,
+    "half": 0.529,
+    "margin": 0.5919060858819896,
+    "scheme": "type2",
+    "beta": 0.5,
+    "planLow": false,
+    "family": "loglogistic",
+    "infoAt": "alt",
+    "delta": 0.35,
+    "target": 0.8,
+    "alpha": 0.05,
+    "j": 0
+   }
+  }
+ ]
+}

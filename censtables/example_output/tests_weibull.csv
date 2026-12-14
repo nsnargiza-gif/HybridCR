@@ -1,0 +1,29 @@
+"Wald, likelihood-ratio and score tests on the same replications, weibull model, shapes gamma=(1.5,0.7). $H_0: a_{1}=1.0$ vs.\ $H_1: a_{1}=1.35$, $\alpha=0.05$, $R=4000$."
+,,,,Size (MCSE $\approx$0.003),Power Emp.,Power Theor.
+$n$,$\beta$,Scheme,$E[D]$,Wald,LR,Score,Wald,LR,Score,$\mathcal{I}(\theta_1)$,$\mathcal{I}(\theta_0)$
+50,0.50,Type-I,25.0,0.060,0.048,0.048,0.122,0.213,0.233,0.182,0.240
+50,0.50,Type-II,25.0,0.049,0.049,0.050,0.092,0.186,0.139,0.162,0.240
+50,0.50,Hybrid,23.6,0.060,0.053,0.036,0.095,0.187,0.139,0.162,0.240
+50,0.50,Random,25.1,0.065,0.057,0.057,0.113,0.214,0.201,0.183,0.257
+50,1.00,Type-I,50.0,0.048,0.052,0.048,0.290,0.390,0.317,0.332,0.518
+50,1.00,Type-II,50.0,0.048,0.052,0.048,0.290,0.390,0.317,0.332,0.518
+50,1.00,Hybrid,50.0,0.048,0.052,0.048,0.290,0.390,0.317,0.332,0.518
+50,1.00,Random,50.0,0.048,0.052,0.048,0.290,0.390,0.317,0.332,0.518
+100,0.50,Type-I,50.0,0.063,0.054,0.053,0.274,0.371,0.390,0.315,0.424
+100,0.50,Type-II,50.0,0.054,0.056,0.056,0.227,0.329,0.275,0.277,0.424
+100,0.50,Hybrid,48.0,0.065,0.060,0.044,0.227,0.329,0.275,0.277,0.424
+100,0.50,Random,50.0,0.047,0.046,0.046,0.258,0.362,0.348,0.318,0.454
+100,1.00,Type-I,100.0,0.048,0.050,0.048,0.602,0.678,0.621,0.578,0.810
+100,1.00,Type-II,100.0,0.048,0.050,0.048,0.602,0.678,0.621,0.578,0.810
+100,1.00,Hybrid,100.0,0.048,0.050,0.048,0.602,0.678,0.621,0.578,0.810
+100,1.00,Random,100.0,0.048,0.050,0.048,0.602,0.678,0.621,0.578,0.810
+200,0.50,Type-I,99.9,0.054,0.047,0.047,0.550,0.623,0.640,0.552,0.706
+200,0.50,Type-II,100.0,0.050,0.050,0.050,0.505,0.581,0.542,0.489,0.706
+200,0.50,Hybrid,97.1,0.054,0.049,0.042,0.505,0.581,0.543,0.489,0.706
+200,0.50,Random,100.0,0.051,0.047,0.047,0.574,0.640,0.632,0.557,0.742
+200,1.00,Type-I,200.0,0.047,0.050,0.046,0.922,0.940,0.925,0.862,0.980
+200,1.00,Type-II,200.0,0.047,0.050,0.046,0.922,0.940,0.925,0.862,0.980
+200,1.00,Hybrid,200.0,0.047,0.050,0.046,0.922,0.940,0.925,0.862,0.980
+200,1.00,Random,200.0,0.047,0.050,0.046,0.922,0.940,0.925,0.862,0.980
+
+"Wald $=(\hat a-a_0)^2J(\hat a)$, LR $=2[\ell(\hat a)-\ell(a_0)]$, score $=U(a_0)^2/(n\mathcal{I}_{jj}(\theta_0))$; all three are referred to $\chi^2_{1,1-\alpha}$ and share the noncentral-$\chi^2_1(\lambda^*)$ limit. Theor.: $\lambda^*=n\Delta^2\mathcal{I}_{jj}$ with $\mathcal{I}$ at the alternative $\theta_1$ (plug-in approximation for a fixed alternative) or at the null $\theta_0$ (local-alternative limit). Size and power are unconditional (all $R$ replications), so the MCSE in the header is exact. Power is \emph{not} size-adjusted: a test whose size exceeds $\alpha$ gains power for that reason alone, so read each power column together with its size column. Mean $|$Emp.$-$Theor.$|$ over all cells and tests: $0.050$ ($\mathcal{I}(\theta_1)$) vs.\ $0.127$ ($\mathcal{I}(\theta_0)$). Largest spread between the three tests: $0.116$ at $n=100$, $\beta=0.5$, Type-I. \textbf{Bold}: size departs from $\alpha$, or power from the $\mathcal{I}(\theta_1)$ plug-in value, by $>2$ MCSE."

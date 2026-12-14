@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Power degradation when the realised sample falls below the plan ($n_{\mathrm{plan}}=321$, exponential, Type-II, $\beta=0.5$, $\Delta=0.35$, $R=4000$).}
+\label{tab:degradation_exponential}
+\small
+\begin{tabular}{rlrrrr}
+\toprule
+$n$ actual & frac.\ of plan & $E[D]$ & Power Emp. (MCSE) & Power Theor. & $\Delta$ vs power at $n_{\mathrm{plan}}$ \\
+\midrule
+321 & 100\% & 161 & 0.869 (0.005) & 0.802 & -- \\
+241 & 75\% & 121 & \textbf{0.744 (0.007)} & 0.683 & -13 pp \\
+160 & 50\% & 80 & \textbf{0.521 (0.008)} & 0.508 & -35 pp \\
+106 & 33\% & 53 & \textbf{0.340 (0.007)} & 0.364 & -53 pp \\
+\bottomrule
+\end{tabular}
+\\[4pt]
+{\small Direct answer to ``is it worth starting with a reduced budget?''. At half the plan $(P_{1/2}-\alpha)/(P_{\mathrm{plan}}-\alpha)=0.57$: the power margin above $\alpha$ is $57\%$ of the margin at $n_{\mathrm{plan}}$. $n_{\mathrm{plan}}$ is the $n^*$ with the exact finite-$n$ information (as in the sample-size table). The last column is the difference to the empirical power at $n_{\mathrm{plan}}$, not to the target. Power Theor.: noncentral-$\chi^2$ approximation ($\mathcal{I}_{11}$ at the alternative $\theta_1$ (plug-in approximation for a fixed alternative, not a limit theorem); for Type-II / hybrid with the exact finite-$n$ information $\mathcal{I}^{(n)}$ at each $n$, the same information as $n_{\mathrm{plan}}$). \textbf{Bold}: empirical power below the target by more than 2 MCSE. Power is unconditional (all $R$ replications; no event of the tested cause counts as not rejected).}
+\end{table}

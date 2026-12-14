@@ -1,0 +1,17 @@
+\begin{table}[htbp]
+\centering
+\caption{Required sample size for 80\% power, loglogistic model ($\Delta=0.35$, $\alpha=0.05$, two-sided Wald, $R=8000$).}
+\label{tab:samplesize_loglogistic}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+$\beta$ & $n^*_\infty$ & $n^*$ ($\mathcal{I}^{(n)}$) & $n$ (finite-sample) & ratio $n/n^*$ & $E[D]^*$ & $\hat\beta_{H_1}(n^*)$ & $P(T_0)(n^*)$ & $E[D]^*$ real $=n^*\hat\beta$ \\
+\midrule
+0.50 & 118 & 118 & 104 & 0.88 & 59 & 0.50 & -- & 59 \\
+0.75 & 100 & 100 & 88 & 0.88 & 75 & 0.75 & -- & 75 \\
+1.00 & 97 & 97 & 84 & 0.87 & 97 & 1.00 & -- & 97 \\
+\bottomrule
+\end{tabular}
+\\[4pt]
+{\small $n^*_\infty=\lceil\lambda_{\mathrm{req}}/(\Delta^2\mathcal{I}_{11})\rceil$ (first-order, $\mathcal{I}_{11}$ at the alternative $\theta_1$ (plug-in approximation for a fixed alternative, not a limit theorem), Type-II). The primary $n^*$ is the smallest $n$ from which $g(m)=m\Delta^2\mathcal{I}^{(m)}(m)\ge\lambda_{\mathrm{req}}$ for every $m$ in a scanned range $[n, n+W]$ ($g$ is not monotone: $r=\lceil\beta m\rceil$ moves in steps; $W$ grows until $g$ exceeds $\lambda_{\mathrm{req}}$ by more than twice the largest dip inside a step; beyond $W$ this is an empirical rule, checked by brute force up to $2n^*$), $\mathcal{I}^{(n)}$ the exact finite-$n$ information (random stopping time of Type-II / hybrid; equal to $n^*_\infty$ for Type-I and random censoring); the other columns are computed at it. $n$ (finite-sample) is the Monte-Carlo size giving the realised 80\% power. $E[D]^*$ real $=n^*\hat\beta$ uses the achieved event fraction under $H_1$ at $n^*$ over all replications (budget by this column; it differs from $n^*\beta$ for the hybrid scheme and through $r=\lceil\beta n\rceil$). $E[D]^*=n^*\beta$ \textbf{varies with $\beta$} here (from $59$ to $97$): the information carried by one event depends on the censoring fraction for this model (Table~\ref{tab:opinfo_loglogistic}); budget events per $\beta$. The first-order $n^*$ is slightly \emph{conservative} (ratio $<1$): the local $\lambda^*$ under-states power at a $35\%$ effect, so $\approx0.88\,n^*$ already reaches the target.}
+\end{table}

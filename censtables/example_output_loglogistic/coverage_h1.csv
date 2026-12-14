@@ -1,0 +1,5 @@
+"Coverage of the $95\%$ Wald interval for cause 1 under $H_0$ and under the alternative $H_1$ ($a_1\!+\!\Delta$, $\Delta=0.35$; Type-II, $n=100$, $\beta=0.75$, $R=4000$)."
+Model,Param.,Cov.\ $H_0$,Cov.\ $H_1$,CI width / theor.
+Log-logistic,a_{1},0.947,0.950,\times1.00
+
+"Coverage under $H_1$ asks whether the interval, centred at $\hat a_1$, contains the \emph{true} alternative value. ``CI width / theor.'' is the mean realised width over the first-order width $2z_{0.975}/\sqrt{n\mathcal{I}_{11}}$; $>1$ indicates the Wald SE runs wide. \textbf{Bold}: $H_1$ coverage departs from $0.95$ by $>2$ MCSE."

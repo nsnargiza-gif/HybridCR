@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Practical recommendations distilled from the validation tables.}
+\label{tab:recommendations}
+\small
+\begin{tabular}{p{4.6cm}p{7.4cm}l}
+\toprule
+Question & Answer & Source \\
+\midrule
+Which scheme gives most power at small $n$ (Exponential)? & Type-I ($+4$ pp); Random ($+2$ pp) vs.\ Type-II at $n=50$, $\beta<1$ & Tab.~\ref{tab:power_exponential} \\
+Which scheme gives most power at small $n$ (Weibull)? & Type-I ($+3$ pp); Random ($+2$ pp) vs.\ Type-II at $n=50$, $\beta<1$ & Tab.~\ref{tab:power_weibull} \\
+When is the noncentral-$\chi^2$ formula reliable (Exponential)? & $E[D]\ge100$ (within $5\%$); $E[D]\ge250$ (within $3\%$) & Tab.~\ref{tab:convergence_exponential} \\
+Does Random match Type-I/II for Exponential? & Yes --- memoryless, $\mathcal{I}_{11}$ equal & Tab.~\ref{tab:opinfo_exponential} \\
+Does Random match Type-I/II for Weibull? & No --- $\mathcal{I}_{11}$ differs by $\sim9\%$ at $\beta=0.5$ & Tab.~\ref{tab:opinfo_weibull} \\
+When does Hybrid deviate from the $n\to\infty$ theory? & emp/th($n\to\infty$) $\mathcal{I}_{11}\approx0.96$--$0.98$ at $\beta<1$: the stopping time $\tau_n$ is random; the exact finite-$n$ information gives emp/exact $1.000$--$1.002$ & Tab.~\ref{tab:opinfo_exponential} \\
+Is the $95\%$ Wald interval calibrated? & Yes at $n=100$, except Gompertz $a_2$ ($-3.1\sigma$) & Tab.~\ref{tab:biassd_type2} \\
+How many subjects for $80\%$ power (Exponential)? & $n^*$ from the exact finite-$n$ information $\mathcal{I}^{(n)}$; finite-sample $n\approx0.87\,n^*$; budget by events ($E[D]^*$ is $\beta$-invariant) & Tab.~\ref{tab:samplesize_exponential} \\
+Wald, LR or score (Exponential)? & size closest to $\alpha$: LR (mean $|$size$-\alpha|$: Wald $0.004$, LR $0.003$, score $0.003$); power closest to the $\mathcal{I}(\theta_1)$ plug-in value: Wald (Wald $0.039$, LR $0.068$, score $0.045$); common limit & Tab.~\ref{tab:tests_exponential} \\
+Wald, LR or score (Weibull)? & size closest to $\alpha$: LR (mean $|$size$-\alpha|$: Wald $0.004$, LR $0.002$, score $0.004$); power closest to the $\mathcal{I}(\theta_1)$ plug-in value: score (Wald $0.043$, LR $0.066$, score $0.041$); common limit & Tab.~\ref{tab:tests_weibull} \\
+What if the sample falls short (Exponential)? & plan $n^*=321$ gives power $0.869$; half the plan gives $0.521$ (margin above $\alpha$: $57\%$ of the planned one) & Tab.~\ref{tab:degradation_exponential} \\
+Do all schemes coincide at $\beta=1$? & Yes --- no censoring (consistency check) & Tab.~\ref{tab:power_exponential} \\
+\bottomrule
+\end{tabular}
+\end{table}

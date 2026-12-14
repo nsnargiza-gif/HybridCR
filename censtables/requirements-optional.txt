@@ -1,0 +1,4 @@
+# Optional, not needed for the package itself:
+mpmath>=1.3        # tests/independent_validation.py (checks B, G, K)
+matplotlib>=3.7    # paper/reproduce_figures.py
+# Node.js >= 18 (not a pip package) for the browser-engine checks (E, G-K, compare_js_python.py)

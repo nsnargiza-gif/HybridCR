@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "Software and validation data for exact Fisher-information sample-size planning under competing risks and censoring"
+message: "If you use this software, please cite it and the MethodsX article describing it."
+type: software
+version: "2.9.2"
+date-released: 2026-12-14
+license: MIT
+# doi: 10.17632/XXXXXXXXXX.1   <- add the Mendeley Data DOI here after the dataset is published
+authors:
+  - family-names: Nurmukhamedova
+    given-names: Nargiza S.
+    affiliation: "National University of Uzbekistan named after Mirzo Ulugbek"
+    email: n.nurmukhamedova@nuu.uz
+repository-code: "https://github.com/nsnargiza-gif/HybridCR/tree/main/censtables"
+keywords:
+  - competing risks
+  - hybrid censoring
+  - Fisher information
+  - sample size
+  - power analysis
+references:
+  - type: article
+    title: "A Bernstein–von Mises theorem for parametric competing risks under hybrid censoring"
+    authors:
+      - {family-names: Nurmukhamedova, given-names: Nargiza}
+      - {family-names: Abdujalilova, given-names: Guzal}
+      - {family-names: Berdimuradov, given-names: Mirkamol}
+      - {family-names: Boltaeva, given-names: Nargiza}
+      - {family-names: Xalilova, given-names: Gulhayo}
+      - {family-names: Yodgorov, given-names: Umidjon}
+      - {family-names: Khamraeva, given-names: Dilsuz}
+      - {family-names: Khamraeva, given-names: Dilafruz}
+    journal: Mathematics
+    volume: 14
+    issue: 18
+    start: 3277
+    year: 2026
+    doi: 10.3390/math14183277
+  - type: article
+    title: "Simulation dataset on power and size of Wald, likelihood-ratio, and score test statistics in parametric competing risks models under hybrid censoring"
+    authors:
+      - {family-names: Nurmukhamedova, given-names: Nargiza S.}
+    journal: Data in Brief
+    volume: 68
+    start: 113136
+    year: 2026
+    doi: 10.1016/j.dib.2026.113136

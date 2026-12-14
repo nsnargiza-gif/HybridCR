@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{$0.95$-quantiles $q$ of the noncentral $\chi^2_p(\lambda^*)$ distribution, i.e.\ $P(\chi^2_p(\lambda^*)\le q)=0.95$.}
+\label{tab:noncentral}
+\small
+\begin{tabular}{lrrr}
+\toprule
+$\lambda^*$ & $p=1$ & $p=2$ & $p=3$ \\
+\midrule
+1.0 & 7.002 & 8.642 & 10.203 \\
+2.0 & 9.358 & 10.838 & 12.284 \\
+5.0 & 15.062 & 16.383 & 17.695 \\
+10.0 & 23.109 & 24.344 & 25.575 \\
+\bottomrule
+\end{tabular}
+\\[4pt]
+{\small These are quantiles of the \emph{alternative} distribution, not test thresholds. The rejection threshold is the central critical value $\chi^2_{p,1-\alpha}$ (Table~\ref{tab:critical_points}); power $=1-F_{\chi^2_p(\lambda^*)}(\chi^2_{p,1-\alpha})$. The table serves to read off how far the alternative distribution sits above the threshold for a given $\lambda^*$ and $p$.}
+\end{table}

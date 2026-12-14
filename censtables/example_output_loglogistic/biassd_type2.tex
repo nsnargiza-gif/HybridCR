@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Bias, SD and 95\%-CI coverage of the MLE of the tested parameter (Type-II censoring, $n=100$, $\beta=0.75$, $\alpha=0.05$, $R=4000$).}
+\label{tab:biassd_type2}
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Model & Param. & True & Bias & Rel.\ bias & SD (MC) & SD (theor.) & 95\% cov.\ (dev.) \\
+\midrule
+Log-logistic & $a_{1}$ & 1.0000 & 0.0058 & 0.6\% & 0.0964 & 0.0951 & 0.947 (-1.0$\sigma$) \\
+ & $a_{2}$ & 0.5000 & 0.0044 & 0.9\% & 0.0814 & 0.0802 & 0.946 (-1.1$\sigma$) \\
+\bottomrule
+\end{tabular}
+\\[4pt]
+{\small The tested parameter of each cause is estimated with the others' shape known (not estimated). For proportional-hazard families $\lambda_j=a_j h_{0j}(t)$ the MLE is closed-form, $\hat a_j=D_j/\sum_i H_{0j}(Z_i)$ (Weibull $H_0=t^{\gamma_j}$, Gompertz $H_0=(e^{b_j t}-1)/b_j$); other families use a numerical 1-D maximisation. Theoretical SD $=1/\sqrt{n\,\mathcal{I}_{jj}}$. Coverage is of the Wald interval $\hat a_j\pm z_{0.975}/\sqrt{J(\hat a_j)}$ ($=\hat a_j\pm z_{0.975}\hat a_j/\sqrt{D_j}$ for proportional families); `dev.'\ is (cov.$-0.95$)/MCSE (MCSE$\approx\sqrt{0.95\cdot0.05/R}\approx0.003$), \textbf{bold} if $>2$ in absolute value. Bias, SD and coverage need an estimate and are therefore \emph{conditional} on $D_j\ge1$ (here every replication had $D_j\ge1$). For the symmetric Wald interval coverage $=1-$conditional size on the same replications; this identity does not hold for the log-scale interval or for coverage under $H_1$. No coverage departs from $0.95$ by more than $2$ MCSE.}
+\end{table}
